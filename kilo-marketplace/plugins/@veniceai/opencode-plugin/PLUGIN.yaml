@@ -1,0 +1,9 @@
+id: "@veniceai/opencode-plugin"
+name: Venice AI
+description: Official Venice AI provider plugin for Kilo and OpenCode. Validates your API key at sign-in, loads the live
+  text model catalog (filtering offline, deprecated, and E2EE models), disables Venice's default system prompt, explains
+  401/402 errors clearly, and displays USD and DIEM balances in the TUI sidebar.
+category: providers
+author: Venice AI
+url: https://github.com/veniceai/venice-agent-plugins/tree/main/opencode
+content: "@veniceai/opencode-plugin"

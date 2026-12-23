@@ -1,0 +1,23 @@
+{
+  "name": "@veniceai/kilo-marketplace-assets",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Venice AI submission assets and schema validation tests for Kilo-Org/kilo-marketplace (MCP server, skills, and OpenCode-format plugin).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veniceai/venice-agent-plugins.git",
+    "directory": "kilo-marketplace"
+  },
+  "scripts": {
+    "test": "node --test test/validate.test.mjs",
+    "sync:skills": "node scripts/sync-skills.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "npm-package-arg": "^12.0.2",
+    "validate-npm-package-name": "^6.0.2",
+    "yaml": "^2.7.0"
+  }
+}

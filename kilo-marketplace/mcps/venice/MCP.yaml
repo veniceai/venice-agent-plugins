@@ -1,0 +1,42 @@
+id: venice
+name: Venice AI
+description: Privacy-first AI inference MCP server for Venice AI with 45 tools across chat, reasoning, image generation and
+  editing, video, audio (TTS/ASR/music), web search and scraping, embeddings, characters, crypto RPC, and billing.
+author: Venice AI
+url: https://github.com/veniceai/venice-mcp-server
+category: development
+prerequisites:
+  - Node.js 20 or newer
+  - Venice API key from https://venice.ai/settings/api (or an x402 wallet token)
+content:
+  - name: NPX
+    prerequisites:
+      - Node.js 20 or newer
+    content: |
+      {
+        "command": "npx",
+        "args": ["-y", "--ignore-scripts", "@veniceai/mcp-server@0.3.2"],
+        "env": {
+          "VENICE_API_KEY": "{{VENICE_API_KEY}}"
+        }
+      }
+    parameters:
+      - name: Venice API Key
+        key: VENICE_API_KEY
+        placeholder: venice_api_key_here
+  - name: NPX (x402 Wallet Auth)
+    prerequisites:
+      - Node.js 20 or newer
+      - Base64 SIWE/Solana x402 wallet token
+    content: |
+      {
+        "command": "npx",
+        "args": ["-y", "--ignore-scripts", "@veniceai/mcp-server@0.3.2"],
+        "env": {
+          "VENICE_SIWX_TOKEN": "{{VENICE_SIWX_TOKEN}}"
+        }
+      }
+    parameters:
+      - name: Venice SIWX Token
+        key: VENICE_SIWX_TOKEN
+        placeholder: your_base64_siwx_token

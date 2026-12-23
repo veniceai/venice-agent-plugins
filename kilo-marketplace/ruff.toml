@@ -1,0 +1,2 @@
+# Upstream skill scripts under skills/ are synced verbatim from veniceai/skills.
+extend-exclude = ["skills/**"]
