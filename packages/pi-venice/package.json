@@ -1,0 +1,63 @@
+{
+  "name": "@veniceai/pi-venice",
+  "version": "0.1.0",
+  "description": "Official Venice AI provider extension for Pi Coding Agent",
+  "license": "MIT",
+  "type": "module",
+  "author": "Venice AI <support@venice.ai> (https://venice.ai)",
+  "homepage": "https://github.com/veniceai/venice-agent-plugins/tree/main/packages/pi-venice#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veniceai/venice-agent-plugins.git",
+    "directory": "packages/pi-venice"
+  },
+  "bugs": {
+    "url": "https://github.com/veniceai/venice-agent-plugins/issues"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "pi-extension",
+    "venice",
+    "venice-ai",
+    "llm",
+    "provider"
+  ],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "pack:check": "npm pack --dry-run"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "^1.11.0",
+    "@earendil-works/pi-coding-agent": "^1.11.0",
+    "@types/node": "^22.19.19",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
