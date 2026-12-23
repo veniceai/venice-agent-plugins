@@ -1,0 +1,3 @@
+- insert:
+    - id: llm-venice
+      name: '@veniceai/dsh-venice'

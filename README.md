@@ -156,6 +156,16 @@ web:
 
 See [`src/hermes_venice_search/README.md`](src/hermes_venice_search/README.md) for per-capability configuration (`web.search_backend` / `web.extract_backend`), upstream provider trade-offs, shared cache notes, and privacy/billing disclosures.
 
+## DeepSeek Harness plugin (`@veniceai/dsh-venice`)
+
+This repository also ships the official Venice AI provider bundle for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) under [`plugins/deepseek-harness/`](plugins/deepseek-harness/):
+
+- Registers the OpenAI-compatible `venice` `pi-ai` provider route (`https://api.venice.ai/api/v1`, `apiKeyEnv: VENICE_API_KEY`).
+- Discovers available, non-deprecated, non-E2EE tool-capable text models from Venice's live `GET /models?type=text` catalog (with `/venice-refresh` and background refresh).
+- Disables Venice's default system prompt via `:include_venice_system_prompt=false`, preserves DSH's `deepseek-harness` `User-Agent`, applies verified OpenAI-completions compatibility flags, and surfaces actionable, secret-safe auth errors.
+
+See the quickstart guides: [English (`plugins/deepseek-harness/README.md`)](plugins/deepseek-harness/README.md) | [中文 (`plugins/deepseek-harness/README.zh.md`)](plugins/deepseek-harness/README.zh.md).
+
 ## Privacy and network access
 
 - Hermes sends your prompts, tool definitions, tool results and `VENICE_API_KEY` to `api.venice.ai`, or to `VENICE_BASE_URL` if you set it.
