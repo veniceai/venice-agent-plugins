@@ -14,3 +14,8 @@ wheels/
 .env.*
 !.env.example
 .envrc
+
+# Node / TypeScript packages
+node_modules/
+packages/*/coverage/
+packages/*/*.tgz
