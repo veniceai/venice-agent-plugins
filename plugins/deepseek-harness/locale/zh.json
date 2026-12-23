@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Venice AI",
+    "description": "通过经过验证的兼容性配置与实时模型目录发现，将 DeepSeek Harness 连接到 Venice AI 的隐私优先 OpenAI 兼容推理接口。"
+  }
+}

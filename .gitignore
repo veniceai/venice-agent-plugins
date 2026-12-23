@@ -14,3 +14,8 @@ wheels/
 .env.*
 !.env.example
 .envrc
+
+# Node / TypeScript harness plugins
+node_modules/
+plugins/*/lib/
+*.tgz

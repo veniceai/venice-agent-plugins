@@ -1,0 +1,88 @@
+{
+  "name": "@veniceai/dsh-venice",
+  "version": "0.1.0",
+  "description": "Official Venice AI model provider plugin for DeepSeek Harness",
+  "author": "Venice AI",
+  "license": "MIT",
+  "homepage": "https://github.com/veniceai/venice-agent-plugins/tree/main/plugins/deepseek-harness#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/veniceai/venice-agent-plugins.git",
+    "directory": "plugins/deepseek-harness"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "venice",
+    "venice-ai",
+    "llm",
+    "provider",
+    "pi-ai"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "engines": {
+    "node": ">=22.0.0",
+    "dsh": ">=0.3.0-rc.1 <1.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "lib/index.js",
+    "lib/index.js.map",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "src",
+    "README.md",
+    "README.zh.md"
+  ],
+  "scripts": {
+    "prepare": "tsdown",
+    "prepack": "pnpm run build",
+    "build": "tsc --emitDeclarationOnly && tsdown",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.20.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.0",
+    "@deepseek-ai/dsh-commands": ">=0.3.0-rc.1 <1.0.0",
+    "@deepseek-ai/dsh-credentials": ">=0.3.0-rc.1 <1.0.0",
+    "@deepseek-ai/dsh-launch-environment": ">=0.3.0-rc.1 <1.0.0",
+    "@deepseek-ai/dsh-llm": ">=0.3.0-rc.1 <1.0.0",
+    "@deepseek-ai/dsh-llm-pi-ai": ">=0.3.0-rc.1 <1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-commands": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "^4.2.1",
+    "@deepseek-ai/dsh-commands": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-credentials": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-launch-environment": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-llm": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-llm-pi-ai": "0.3.0-rc.4",
+    "@types/node": "^22.15.0",
+    "tsdown": "^0.22.2",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

@@ -128,3 +128,17 @@ uv build --clear
 
 The wheel and source distribution are written to `dist/`. Release publishing
 is documented separately in [`docs/PUBLISHING.md`](docs/PUBLISHING.md).
+
+## DeepSeek Harness plugin (`plugins/deepseek-harness`)
+
+The DeepSeek Harness bundle (`@veniceai/dsh-venice`) is a self-contained Node.js / TypeScript package (Node 22+, `pnpm`):
+
+```bash
+cd plugins/deepseek-harness
+pnpm install
+pnpm run typecheck
+pnpm run build
+pnpm test
+```
+
+All automated tests mock Venice HTTP endpoints locally and require no API key.
